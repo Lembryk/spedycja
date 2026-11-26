@@ -1,0 +1,1 @@
+POST http://localhost:8080/zlecenia?nip=123&cena=100.0
