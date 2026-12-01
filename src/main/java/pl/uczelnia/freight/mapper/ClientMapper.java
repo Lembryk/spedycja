@@ -1,7 +1,7 @@
 package pl.uczelnia.freight.mapper;
 
 import org.springframework.stereotype.Component;
-import pl.uczelnia.freight.Dto.*;
+import pl.uczelnia.freight.dto.*;
 import pl.uczelnia.freight.model.*;
 
 @Component
