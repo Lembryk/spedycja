@@ -1,1 +1,5 @@
-POST http://localhost:8080/zlecenia?nip=123&cena=100.0
+### Create an order for an existing client (NIP must exist in the clients table)
+POST http://localhost:8080/orders?nip=123&price=100.0
+
+### Cancel an order (soft cancel, the row stays in the database)
+PATCH http://localhost:8080/orders/1

@@ -1,34 +1,36 @@
-package pl.uczelnia.spedycja.model;
+package pl.uczelnia.freight.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity
-public class Klient {
+@Table(name = "clients")
+public class Client {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String nazwaFirmy;
+    private String companyName;
     private String nip;
     private String email;
 
-    public Klient() {
+    public Client() {
     }
 
-    public Klient(Long id, String nazwaFirmy, String nip, String email) {
+    public Client(Long id, String companyName, String nip, String email) {
         this.id = id;
-        this.nazwaFirmy = nazwaFirmy;
+        this.companyName = companyName;
         this.nip = nip;
         this.email = email;
     }
 
     @Override
     public String toString() {
-        return "Klient{" +
+        return "Client{" +
                 "id=" + id +
-                ", nazwaFirmy='" + nazwaFirmy + '\'' +
+                ", companyName='" + companyName + '\'' +
                 ", nip='" + nip + '\'' +
                 ", email='" + email + '\'' +
                 '}';
@@ -42,12 +44,12 @@ public class Klient {
         this.id = id;
     }
 
-    public String getNazwaFirmy() {
-        return nazwaFirmy;
+    public String getCompanyName() {
+        return companyName;
     }
 
-    public void setNazwaFirmy(String nazwaFirmy) {
-        this.nazwaFirmy = nazwaFirmy;
+    public void setCompanyName(String companyName) {
+        this.companyName = companyName;
     }
 
     public String getNip() {
@@ -66,5 +68,5 @@ public class Klient {
         this.email = email;
     }
 
-    //todo tworzenie klienta wyszukiwanie klienta po mailu, po nipe, po id
+    //todo tworzenie klienta, wyszukiwanie klienta po mailu, po nipie, po id
 }
