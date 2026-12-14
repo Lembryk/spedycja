@@ -1,8 +1,8 @@
-package pl.uczelnia.freight;
+package pl.freight;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import pl.uczelnia.freight.model.Client;
+import pl.freight.model.Client;
 
 @SpringBootApplication
 public class FreightApplication {

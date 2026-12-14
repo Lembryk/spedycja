@@ -4,8 +4,11 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
-import pl.uczelnia.freight.repository.ClientRepository;
-import pl.uczelnia.freight.repository.OrderRepository;
+import pl.freight.repository.ClientRepository;
+import pl.freight.repository.OrderRepository;
+import pl.freight.service.OrderService;
+
+import java.math.BigDecimal;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -27,7 +30,7 @@ class OrderServiceTest {
         // Act & Assert
         // Oczekujemy, że kod wewnątrz nawiasów () -> {...} wyrzuci IllegalArgumentException
         IllegalArgumentException exception = assertThrows(IllegalArgumentException.class, () -> {
-            orderService.createOrder("123", 100.0);
+            orderService.createOrder("123", new BigDecimal("100.00"));
         });
 
         // Sprawdzamy, czy treść rzuconego błędu to dokładnie ta, którą wpisaliśmy w serwisie

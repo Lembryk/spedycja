@@ -1,33 +1,19 @@
-package pl.uczelnia.freight.model;
+package pl.freight.dto;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.ManyToOne;
-import jakarta.persistence.Table;
-
+import java.math.BigDecimal;
 import java.time.LocalDate;
 
-@Entity
-@Table(name = "orders")
-public class Order {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+public class OrderResponseDTO {
     private Long id;
-    private String nazwa;
-    private String opis;
     private LocalDate receiptDate;
-    private Double price;
-    @ManyToOne
-    private Client client;
+    private BigDecimal price;
+    private ClientResponseDTO client;
     private LocalDate acceptanceDate;
     private LocalDate completionDate;
     private boolean active;
     private boolean cancelled;
 
-    public Order() {
+    public OrderResponseDTO() {
     }
 
     public Long getId() {
@@ -46,19 +32,19 @@ public class Order {
         this.receiptDate = receiptDate;
     }
 
-    public Double getPrice() {
+    public BigDecimal getPrice() {
         return price;
     }
 
-    public void setPrice(Double price) {
+    public void setPrice(BigDecimal price) {
         this.price = price;
     }
 
-    public Client getClient() {
+    public ClientResponseDTO getClient() {
         return client;
     }
 
-    public void setClient(Client client) {
+    public void setClient(ClientResponseDTO client) {
         this.client = client;
     }
 

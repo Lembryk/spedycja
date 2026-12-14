@@ -1,4 +1,4 @@
-package pl.uczelnia.freight.model;
+package pl.freight.model;
 
 public class Route {
     private Location start;

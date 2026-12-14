@@ -1,8 +1,10 @@
-package pl.uczelnia.freight.dto;
+package pl.freight.dto;
+
+import java.math.BigDecimal;
 
 public class OrderRequestDTO {
     private String nip;
-    private Double price;
+    private BigDecimal price;
 
     public OrderRequestDTO() {
     }
@@ -15,11 +17,11 @@ public class OrderRequestDTO {
         this.nip = nip;
     }
 
-    public Double getPrice() {
+    public BigDecimal getPrice() {
         return price;
     }
 
-    public void setPrice(Double price) {
+    public void setPrice(BigDecimal price) {
         this.price = price;
     }
 }

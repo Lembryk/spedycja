@@ -1,4 +1,4 @@
-package pl.uczelnia.freight.model;
+package pl.freight.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

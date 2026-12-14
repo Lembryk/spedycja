@@ -1,12 +1,12 @@
-package pl.uczelnia.freight.controller;
+package pl.freight.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import pl.uczelnia.freight.dto.OrderRequestDTO;
-import pl.uczelnia.freight.dto.OrderResponseDTO;
-import pl.uczelnia.freight.mapper.OrderMapper;
-import pl.uczelnia.freight.model.Order;
-import pl.uczelnia.freight.service.OrderService;
+import pl.freight.dto.OrderRequestDTO;
+import pl.freight.dto.OrderResponseDTO;
+import pl.freight.mapper.OrderMapper;
+import pl.freight.model.Order;
+import pl.freight.service.OrderService;
 
 import java.util.List;
 
