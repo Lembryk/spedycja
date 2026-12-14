@@ -1,8 +1,10 @@
-package pl.uczelnia.freight.mapper;
+package pl.freight.mapper;
 
 import org.springframework.stereotype.Component;
-import pl.uczelnia.freight.dto.*;
-import pl.uczelnia.freight.model.*;
+import pl.freight.dto.OrderResponseDTO;
+import pl.freight.model.Order;
+import pl.freight.dto.*;
+import pl.freight.model.*;
 
 @Component
 public class OrderMapper {

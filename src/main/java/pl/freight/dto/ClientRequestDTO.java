@@ -1,4 +1,4 @@
-package pl.uczelnia.freight.dto;
+package pl.freight.dto;
 
 public class ClientRequestDTO {
 

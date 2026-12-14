@@ -1,5 +1,25 @@
-### Create an order for an existing client (NIP must exist in the clients table)
-POST http://localhost:8080/orders?nip=123&price=100.0
+### Create an order
+POST http://localhost:8080/orders
+Content-Type: application/json
 
-### Cancel an order (soft cancel, the row stays in the database)
-PATCH http://localhost:8080/orders/1
+{
+  "nip": "123",
+  "price": 100.0
+}
+
+### Geoapify address suggestions
+# Set GEOAPIFY_API_KEY in the application environment.
+GET http://localhost:8080/addresses/suggestions?text=Warszawa%20Marsza%C5%82kowska
+Accept: application/json
+
+### Truck route from Lublin to Warsaw
+POST http://localhost:8080/routes/calculate
+Content-Type: application/json
+Accept: application/json
+
+{
+  "waypoints": [
+    { "latitude": 51.2465, "longitude": 22.5684 },
+    { "latitude": 52.2297, "longitude": 21.0122 }
+  ]
+}

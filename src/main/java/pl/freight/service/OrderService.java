@@ -1,11 +1,12 @@
-package pl.uczelnia.freight.service;
+package pl.freight.service;
 
 import org.springframework.stereotype.Service;
-import pl.uczelnia.freight.model.Client;
-import pl.uczelnia.freight.model.Order;
-import pl.uczelnia.freight.repository.ClientRepository;
-import pl.uczelnia.freight.repository.OrderRepository;
+import pl.freight.model.Client;
+import pl.freight.model.Order;
+import pl.freight.repository.ClientRepository;
+import pl.freight.repository.OrderRepository;
 
+import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
 
@@ -20,7 +21,7 @@ public class OrderService {
         this.clientRepository = clientRepository;
     }
 
-    public Order createOrder(String nip, Double price) {
+    public Order createOrder(String nip, BigDecimal price) {
         Client foundClient = clientRepository.findByNip(nip);
         if (foundClient == null) {
             throw new IllegalArgumentException("No such client");
