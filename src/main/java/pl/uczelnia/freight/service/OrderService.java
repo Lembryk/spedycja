@@ -8,7 +8,7 @@ import pl.uczelnia.freight.repository.OrderRepository;
 
 import java.time.LocalDate;
 import java.util.List;
-
+//todo statusy
 @Service
 public class OrderService {
 
